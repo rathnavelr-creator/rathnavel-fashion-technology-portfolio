@@ -25,6 +25,9 @@ import {
   type CSSProperties,
 } from "react";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const assetPath = (path: string) => `${basePath}${path}`;
+
 const projects = [
   {
     number: "01",
@@ -188,7 +191,7 @@ function ImageLoop({ images, label }: { images: GalleryImage[]; label: string })
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={image.src}
+                  src={assetPath(image.src)}
                   alt={copy === 0 ? image.alt : ""}
                   width={image.width}
                   height={image.height}
@@ -772,7 +775,7 @@ export default function Portfolio() {
             <div className="hero-image-wrap" data-build="pop">
               <div className="hero-image-glow" />
               <Image
-                src="/headshot.png"
+                src={assetPath("/headshot.png")}
                 alt="Portrait of Rathnavel R"
                 width={1122}
                 height={1402}
@@ -791,7 +794,7 @@ export default function Portfolio() {
               </p>
               <div className="hero-actions" data-build="pop">
                 <a className="button button-primary" href="#work">View work <ArrowDownRight size={16} /></a>
-                <a className="button button-secondary" href="/resume">View Resume <ArrowUpRight size={15} /></a>
+                <a className="button button-secondary" href={`${basePath}/resume/`}>View Resume <ArrowUpRight size={15} /></a>
                 <span className="location-label"><span className="location-dot" /> Based in Erode, India</span>
               </div>
             </div>
@@ -1063,7 +1066,7 @@ export default function Portfolio() {
                   <div className="project-gallery-stage">
                     <Image
                       key={selectedProjectImages[selectedImageIndex].src}
-                      src={selectedProjectImages[selectedImageIndex].src}
+                      src={assetPath(selectedProjectImages[selectedImageIndex].src)}
                       alt={selectedProjectImages[selectedImageIndex].alt}
                       width={selectedProjectImages[selectedImageIndex].width}
                       height={selectedProjectImages[selectedImageIndex].height}
@@ -1106,7 +1109,7 @@ export default function Portfolio() {
                           aria-label={`Show photo ${index + 1}: ${image.alt}`}
                           aria-current={index === selectedImageIndex ? "true" : undefined}
                         >
-                          <Image src={image.src} alt="" width={image.width} height={image.height} />
+                          <Image src={assetPath(image.src)} alt="" width={image.width} height={image.height} />
                         </button>
                       ))}
                     </div>
