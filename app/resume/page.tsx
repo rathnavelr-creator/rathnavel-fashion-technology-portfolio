@@ -13,7 +13,7 @@ export default function ResumePage() {
     <main className="resume-page">
       <header className="resume-topbar">
         <a className="monogram" href={`${basePath}/`} aria-label="Rathnavel R home">
-          <Image className="brand-logo" src={`${basePath}/brand-logo.png`} alt="" width={32} height={32} />
+          <Image className="brand-logo" src={`${basePath}/brand-logo.png`} alt="" width={38} height={38} />
         </a>
         <a className="resume-back" href={`${basePath}/`}>
           <ArrowLeft size={14} /> Back to portfolio
