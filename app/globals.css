@@ -203,7 +203,7 @@ button { font: inherit; }
 .hackathon-line { width: 22px; height: 1px; background: var(--accent); }
 
 .about-section { padding-bottom: 137px; }
-.about-copy { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 65px; max-width: 950px; margin: 0 0 68px auto; }
+.about-copy { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 65px; max-width: 950px; margin: 0 auto 68px 0; }
 .about-copy-text { display: grid; gap: 20px; }
 .about-copy p { color: #b6b6bd; font-size: 13px; line-height: 1.9; margin: 0; }
 .about-portrait { justify-self: start; display: block; width: min(100%, 300px); height: auto; }
