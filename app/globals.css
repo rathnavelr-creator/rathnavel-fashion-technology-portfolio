@@ -521,7 +521,9 @@ button { font: inherit; }
 }
 
 .hero-bio,
+.hero-role,
 .section-intro,
+.project-type,
 .project-subtitle,
 .project-main ul,
 .record-note,
@@ -536,7 +538,11 @@ button { font: inherit; }
 .project-dialog-details ul,
 .project-dialog-details .project-subtitle,
 .project-gallery-empty,
+.project-gallery-caption,
 .resume-fallback,
-.stack-caption {
+.stack-caption,
+.source-note,
+.contact-links strong,
+.footer p {
   font-size: 14px;
 }
