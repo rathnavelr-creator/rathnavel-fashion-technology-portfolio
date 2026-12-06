@@ -205,6 +205,7 @@ button { font: inherit; }
 .about-section { padding-bottom: 137px; }
 .about-copy { display: grid; grid-template-columns: 1fr 1fr; gap: 65px; max-width: 950px; margin: 0 0 68px auto; }
 .about-copy p { color: #b6b6bd; font-size: 13px; line-height: 1.9; margin: 0; }
+.about-portrait { grid-column: 1 / -1; justify-self: center; display: block; width: min(100%, 360px); height: auto; }
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .skill-group { padding: 24px 26px 28px 0; }
 .skill-group + .skill-group { border-left: 1px solid var(--line); padding-left: 26px; }
