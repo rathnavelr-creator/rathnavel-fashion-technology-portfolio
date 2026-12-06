@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ArrowDownToLine, ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -11,7 +12,9 @@ export default function ResumePage() {
   return (
     <main className="resume-page">
       <header className="resume-topbar">
-        <a className="monogram" href={`${basePath}/`} aria-label="Rathnavel R home">RR<span>.</span></a>
+        <a className="monogram" href={`${basePath}/`} aria-label="Rathnavel R home">
+          <Image className="brand-logo" src={`${basePath}/brand-logo.png`} alt="" width={32} height={32} />
+        </a>
         <a className="resume-back" href={`${basePath}/`}>
           <ArrowLeft size={14} /> Back to portfolio
         </a>

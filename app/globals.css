@@ -42,6 +42,9 @@ button { font: inherit; }
 }
 .monogram { font-family: var(--font-anton), Impact, sans-serif; font-size: 24px; letter-spacing: -.06em; }
 .monogram span { color: var(--accent); }
+.brand-logo { display: block; width: 32px; height: 32px; object-fit: contain; }
+.footer .brand-logo { width: 26px; height: 26px; }
+.boot-mark .brand-logo { width: 48px; height: 48px; }
 .topbar nav { display: flex; gap: 34px; color: #b4b4bb; font-size: 12px; }
 .topbar nav a, .back-top { transition: color .2s ease; }
 .topbar nav a:hover, .back-top:hover { color: var(--accent); }

@@ -751,7 +751,9 @@ export default function Portfolio() {
     <>
       {booting && (
         <div className="boot-loader" aria-label="Preparing portfolio">
-          <span className="boot-mark">RR</span>
+          <span className="boot-mark">
+            <Image src={assetPath("/brand-logo.png")} alt="" width={48} height={48} />
+          </span>
           <span className="boot-track"><i /></span>
           <span className="boot-caption">ASSEMBLING THE DETAILS</span>
         </div>
@@ -759,7 +761,9 @@ export default function Portfolio() {
 
       <div className="site-shell">
         <header className="topbar">
-          <a className="monogram" href="#top" aria-label="Rathnavel R home">RR<span>.</span></a>
+          <a className="monogram" href="#top" aria-label="Rathnavel R home">
+            <Image className="brand-logo" src={assetPath("/brand-logo.png")} alt="" width={32} height={32} />
+          </a>
           <nav aria-label="Main navigation">
             <a href="#work">Work</a>
             <a href="#record">Record</a>
@@ -1003,7 +1007,9 @@ export default function Portfolio() {
         </main>
 
         <footer className="footer">
-          <a className="monogram" href="#top" aria-label="Back to top">RR<span>.</span></a>
+          <a className="monogram" href="#top" aria-label="Back to top">
+            <Image className="brand-logo" src={assetPath("/brand-logo.png")} alt="" width={26} height={26} />
+          </a>
           <p>Rathnavel R <span>·</span> Fashion Technology</p>
           <a href="#top" className="back-top">BACK TO TOP <ArrowUpRight size={13} /></a>
         </footer>
