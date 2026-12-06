@@ -819,7 +819,7 @@ export default function Portfolio() {
             <div className="section-heading">
               <div>
                 <p className="eyebrow" data-build="type">01 / Selected work</p>
-                <h2 data-build="wipe">Work that ships<span>.</span></h2>
+                <h2 data-build="wipe">Projects<span>.</span></h2>
                 <p className="section-intro" data-build="type">A mix of industrial engineering, apparel technology and design.</p>
               </div>
               <div className="work-metrics">
@@ -901,7 +901,7 @@ export default function Portfolio() {
             <div className="section-heading record-heading">
               <div>
                 <p className="eyebrow" data-build="type">03 / The record</p>
-                <h2 data-build="wipe">Learning by <span>doing.</span></h2>
+                <h2 data-build="wipe">Experience<span>.</span></h2>
               </div>
               <p className="record-note" data-build="type">Experience, practice and study — each one connected to how things are made.</p>
             </div>
@@ -944,7 +944,7 @@ export default function Portfolio() {
             <div className="section-heading">
               <div>
                 <p className="eyebrow" data-build="type">04 / A little about me</p>
-                <h2 data-build="wipe">Made to <span>make.</span></h2>
+                <h2 data-build="wipe">About <span>me.</span></h2>
               </div>
             </div>
             <div className="about-copy">
