@@ -948,8 +948,10 @@ export default function Portfolio() {
               </div>
             </div>
             <div className="about-copy">
-              <p data-build="type">I&apos;m a final-year Fashion Technology student with internship exposure across textile processing and apparel production. My academic and practical work has taken me through operation breakdown, production monitoring, bottleneck analysis, digital pattern making and garment construction.</p>
-              <p data-build="type">I&apos;m interested in Industrial Engineering and Merchandising, especially where thoughtful measurement and a clear view of the production floor can support better decisions and more consistent processes.</p>
+              <div className="about-copy-text">
+                <p data-build="type">I&apos;m a final-year Fashion Technology student with internship exposure across textile processing and apparel production. My academic and practical work has taken me through operation breakdown, production monitoring, bottleneck analysis, digital pattern making and garment construction.</p>
+                <p data-build="type">I&apos;m interested in Industrial Engineering and Merchandising, especially where thoughtful measurement and a clear view of the production floor can support better decisions and more consistent processes.</p>
+              </div>
               <Image className="about-portrait" src={assetPath("/about-portrait.jpg")} alt="Portrait of Rathnavel R" width={782} height={768} />
             </div>
             <div className="skills-grid">
