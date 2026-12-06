@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import { ArrowDownToLine, ArrowLeft } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Resume — Rathnavel R",
+};
+
+export default function ResumePage() {
+  return (
+    <main className="resume-page">
+      <header className="resume-topbar">
+        <a className="monogram" href="/" aria-label="Rathnavel R home">RR<span>.</span></a>
+        <a className="resume-back" href="/">
+          <ArrowLeft size={14} /> Back to portfolio
+        </a>
+      </header>
+
+      <section aria-labelledby="resume-title">
+        <div className="resume-heading">
+          <div>
+            <p className="eyebrow">RATHNAVEL R / CURRICULUM VITAE</p>
+            <h1 id="resume-title">Resume</h1>
+          </div>
+          <a className="resume-download" href="/resume.pdf" download>
+            <ArrowDownToLine size={15} /> Download PDF
+          </a>
+        </div>
+
+        <iframe
+          className="resume-viewer"
+          src="/resume.pdf#view=FitH"
+          title="Rathnavel R resume PDF"
+        />
+        <p className="resume-fallback">
+          If the PDF is not displayed, <a href="/resume.pdf">open the resume PDF</a>.
+        </p>
+      </section>
+    </main>
+  );
+}
