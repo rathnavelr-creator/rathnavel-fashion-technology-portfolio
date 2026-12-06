@@ -199,9 +199,6 @@ button { font: inherit; }
 .coursework { margin-top: 22px; padding-top: 15px; border-top: 1px solid #2d2d31; }
 .coursework > span { color: #888890; font: 9px var(--font-geist-mono), monospace; text-transform: uppercase; }
 .coursework p { margin: 8px 0 0; color: #a3a3aa; font-size: 10px; line-height: 1.7; }
-.hackathon-note { display: flex; align-items: center; gap: 11px; margin: 30px 0 0 69px; color: #73737b; font: 9px var(--font-geist-mono), monospace; }
-.hackathon-line { width: 22px; height: 1px; background: var(--accent); }
-
 .about-section { padding-bottom: 137px; }
 .about-copy { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 65px; max-width: 950px; margin: 0 auto 68px 0; }
 .about-copy-text { display: grid; gap: 20px; }
@@ -355,7 +352,6 @@ button { font: inherit; }
   .timeline-content h3 { font-size: 22px; }
   .timeline-company { line-height: 1.7; }
   .education-card { padding: 21px 19px; }
-  .hackathon-note { margin-left: 48px; font-size: 8px; line-height: 1.6; }
   .about-copy { grid-template-columns: 1fr; gap: 19px; margin: 0 0 40px; }
   .about-copy p { font-size: 11px; }
   .skills-grid { grid-template-columns: 1fr; }

@@ -935,9 +935,6 @@ export default function Portfolio() {
                 </div>
               </aside>
             </div>
-            <div className="hackathon-note" data-build="type">
-              <span className="hackathon-line" /> No hackathon entries are listed in the supplied resume.
-            </div>
           </section>
 
           <section id="about" className="section about-section">
